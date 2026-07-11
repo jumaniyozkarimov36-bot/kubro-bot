@@ -1,0 +1,6 @@
+{
+  "name": "Kubro School Bot Manager",
+  "description": "Kubro School Telegram boti uchun boshqaruv paneli, real vaqt rejimidagi simulyator va o'zbek tili qo'llab-quvvatlanadigan ariza tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

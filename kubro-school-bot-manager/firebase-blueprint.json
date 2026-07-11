@@ -1,0 +1,42 @@
+{
+  "entities": {
+    "registrations": {
+      "title": "Registration",
+      "description": "User registrations for Kubro School",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "name": { "type": "string" },
+        "phone": { "type": "string" },
+        "telegram_id": { "type": "string" },
+        "username": { "type": "string" },
+        "status": { "type": "string" },
+        "region": { "type": "string" },
+        "district": { "type": "string" },
+        "source": { "type": "string" }
+      },
+      "required": ["id", "name", "phone"]
+    },
+    "config": {
+      "title": "BotConfig",
+      "description": "Telegram bot settings config",
+      "type": "object",
+      "properties": {
+        "botToken": { "type": "string" },
+        "adminChatId": { "type": "string" },
+        "channelUrl": { "type": "string" },
+        "isBotRunning": { "type": "boolean" }
+      }
+    }
+  },
+  "firestore": {
+    "/registrations/{regId}": {
+      "schema": "registrations",
+      "description": "User registration entries"
+    },
+    "/config/{configId}": {
+      "schema": "config",
+      "description": "Config parameters"
+    }
+  }
+}
